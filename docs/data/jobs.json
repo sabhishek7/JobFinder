@@ -1,26 +1,16 @@
 {
-  "generated_at": "2026-11-29T10:47:41.440764+00:00",
+  "generated_at": "2026-11-30T12:01:38.935636+00:00",
   "count": 10,
   "jobs": [
     {
-      "title": "Developer Experiences Manager",
-      "company": "Vercel",
-      "location": "Hybrid - London",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-24",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
-    },
-    {
       "title": "Account Development Representative",
       "company": "MongoDB",
-      "location": "New York City",
+      "location": "Bengaluru",
       "work_mode": "Remote",
       "salary": "Not disclosed",
       "posted": "2026-11-25",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7310506"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
     },
     {
       "title": "Account Development Representative - Arabic Speaking",
@@ -101,6 +91,16 @@
       "posted": "2026-11-25",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318370"
+    },
+    {
+      "title": "Renewals Specialist",
+      "company": "MongoDB",
+      "location": "Mexico City",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-11-25",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
     }
   ]
 }
