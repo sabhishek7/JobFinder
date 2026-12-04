@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-03T00:50:29.339138+00:00",
+  "generated_at": "2026-12-04T03:25:45.543845+00:00",
   "count": 10,
   "jobs": [
+    {
+      "title": "Intermediate Backend Engineer, India",
+      "company": "GitLab",
+      "location": "Bangalore, India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
+    },
+    {
+      "title": "Enterprise Account Executive, Bengaluru",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
+    },
+    {
+      "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
+    },
     {
       "title": "Business Development Representative, UK&I",
       "company": "Vercel",
@@ -35,12 +75,12 @@
     {
       "title": "Account Development Representative",
       "company": "MongoDB",
-      "location": "S\u00e3o Paulo",
+      "location": "Sydney",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7318028"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896"
     },
     {
       "title": "Account Development Representative - Arabic Speaking",
@@ -48,7 +88,7 @@
       "location": "Dublin",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8273899"
     },
@@ -58,49 +98,9 @@
       "location": "Dublin",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-02",
+      "posted": "2026-12-03",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8240010"
-    },
-    {
-      "title": "Account Development Representative - English Speaking (SDR/BDR)",
-      "company": "MongoDB",
-      "location": "Dublin, Ireland",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-02",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
-    },
-    {
-      "title": "Commercial Growth Account Executive",
-      "company": "MongoDB",
-      "location": "Boston",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-02",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7172630"
-    },
-    {
-      "title": "Enterprise Business Development Representative",
-      "company": "MongoDB",
-      "location": "Boston",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-02",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7310552"
-    },
-    {
-      "title": "Financial Analyst, P&T",
-      "company": "MongoDB",
-      "location": "New York City",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-02",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8328622"
     }
   ]
 }
