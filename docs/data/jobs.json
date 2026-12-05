@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T03:25:45.543845+00:00",
+  "generated_at": "2026-12-05T10:59:48.218995+00:00",
   "count": 10,
   "jobs": [
     {
-      "title": "Intermediate Backend Engineer, India",
-      "company": "GitLab",
-      "location": "Bangalore, India",
+      "title": "Account Development Representative",
+      "company": "MongoDB",
+      "location": "Bengaluru",
       "work_mode": "Remote",
       "salary": "Not disclosed",
       "posted": "2026-12-03",
       "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8775507002"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
     },
     {
       "title": "Commercial Account Executive",
@@ -18,7 +18,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
@@ -28,7 +28,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
     },
@@ -38,7 +38,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-03",
+      "posted": "2026-12-04",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
     },
@@ -73,16 +73,6 @@
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
     },
     {
-      "title": "Account Development Representative",
-      "company": "MongoDB",
-      "location": "Sydney",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-03",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896"
-    },
-    {
       "title": "Account Development Representative - Arabic Speaking",
       "company": "MongoDB",
       "location": "Dublin",
@@ -101,6 +91,16 @@
       "posted": "2026-12-03",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8240010"
+    },
+    {
+      "title": "Account Development Representative - English Speaking (SDR/BDR)",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
     }
   ]
 }
