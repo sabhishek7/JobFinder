@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:53:28.700612+00:00",
+  "generated_at": "2026-12-08T13:32:16.321901+00:00",
   "count": 10,
   "jobs": [
     {
@@ -8,7 +8,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
@@ -18,7 +18,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
     },
@@ -28,39 +28,19 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-04",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
     },
     {
-      "title": "Customer Support Engineer",
-      "company": "Vercel",
-      "location": "Remote - Australia",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-30",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
-    },
-    {
-      "title": "Developer Experiences Manager",
-      "company": "Vercel",
-      "location": "Hybrid - London",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-11-30",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
-    },
-    {
       "title": "Account Development Representative",
       "company": "MongoDB",
-      "location": "Sydney",
+      "location": "Hong Kong",
       "work_mode": "Remote",
       "salary": "Not disclosed",
       "posted": "2026-12-03",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
     },
     {
       "title": "Account Development Representative - Arabic Speaking",
@@ -71,6 +51,26 @@
       "posted": "2026-12-03",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8273899"
+    },
+    {
+      "title": "Account Development Representative - English Speaking (SDR/BDR)",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
+    },
+    {
+      "title": "Commercial Growth Account Executive",
+      "company": "MongoDB",
+      "location": "Boston",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-03",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7172630"
     },
     {
       "title": "LATAM - Jr Solutions Developer",
