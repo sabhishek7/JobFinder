@@ -1,14 +1,34 @@
 {
-  "generated_at": "2026-12-08T13:32:16.321901+00:00",
+  "generated_at": "2026-12-09T15:14:04.762293+00:00",
   "count": 10,
   "jobs": [
+    {
+      "title": "Consulting Architect - Platform",
+      "company": "Elastic",
+      "location": "India",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
+    },
+    {
+      "title": "Account Development Representative",
+      "company": "MongoDB",
+      "location": "Bengaluru",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
+    },
     {
       "title": "Commercial Account Executive",
       "company": "Okta",
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
@@ -18,7 +38,7 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
     },
@@ -28,19 +48,29 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
     },
     {
-      "title": "Account Development Representative",
-      "company": "MongoDB",
-      "location": "Hong Kong",
+      "title": "Customer Support Engineer",
+      "company": "Vercel",
+      "location": "Remote - Australia",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-03",
+      "posted": "2026-12-07",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
+    },
+    {
+      "title": "Developer Experiences Manager",
+      "company": "Vercel",
+      "location": "Hybrid - London",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-07",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
     },
     {
       "title": "Account Development Representative - Arabic Speaking",
@@ -48,19 +78,9 @@
       "location": "Dublin",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-03",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8273899"
-    },
-    {
-      "title": "Account Development Representative - English Speaking (SDR/BDR)",
-      "company": "MongoDB",
-      "location": "Dublin, Ireland",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-03",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
     },
     {
       "title": "Commercial Growth Account Executive",
@@ -68,7 +88,7 @@
       "location": "Boston",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-03",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7172630"
     },
@@ -81,26 +101,6 @@
       "posted": "2026-12-05",
       "source": "RemoteOK",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621"
-    },
-    {
-      "title": "Senior Back-End Java Engineer (CX domain)",
-      "company": "Miratech",
-      "location": "Canada Only",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-05",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619"
-    },
-    {
-      "title": "LATAM- Virtual Events Coordinator  (Argentina Listed for Platform Purposes)",
-      "company": "Ruvixx",
-      "location": "Latin America",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-04",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-virtual-events-coordinator-argentina-listed-for-platform-purposes-ruvixx-1138577"
     }
   ]
 }
