@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:14:04.762293+00:00",
+  "generated_at": "2026-12-10T17:05:28.366924+00:00",
   "count": 10,
   "jobs": [
     {
@@ -11,26 +11,6 @@
       "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
-    },
-    {
-      "title": "Account Development Representative",
-      "company": "MongoDB",
-      "location": "Bengaluru",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
-    },
-    {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
     {
       "title": "Enterprise Account Executive, Bengaluru",
@@ -51,6 +31,16 @@
       "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-10",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
     },
     {
       "title": "Customer Support Engineer",
@@ -83,24 +73,34 @@
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8273899"
     },
     {
-      "title": "Commercial Growth Account Executive",
+      "title": "Enterprise Business Development Representative",
       "company": "MongoDB",
       "location": "Boston",
       "work_mode": "Remote",
       "salary": "Not disclosed",
       "posted": "2026-12-08",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7172630"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7310552"
     },
     {
-      "title": "LATAM - Jr Solutions Developer",
-      "company": "Ruvixx",
-      "location": "Latin America",
+      "title": "Financial Analyst, P&T",
+      "company": "MongoDB",
+      "location": "New York City",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-05",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621"
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462952"
+    },
+    {
+      "title": "Renewals Specialist",
+      "company": "MongoDB",
+      "location": "Mexico City",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
     }
   ]
 }
