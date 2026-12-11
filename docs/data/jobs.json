@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:05:28.366924+00:00",
+  "generated_at": "2026-12-11T18:30:16.754146+00:00",
   "count": 10,
   "jobs": [
     {
@@ -13,14 +13,24 @@
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
     },
     {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Bengaluru, India",
+      "work_mode": "On-site",
+      "salary": "Not disclosed",
+      "posted": "2026-12-11",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288466"
+    },
+    {
       "title": "Enterprise Account Executive, Bengaluru",
       "company": "Okta",
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8003027"
     },
     {
       "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
@@ -28,19 +38,9 @@
       "location": "Bengaluru, India",
       "work_mode": "On-site",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016"
-    },
-    {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-10",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
     },
     {
       "title": "Customer Support Engineer",
@@ -61,6 +61,16 @@
       "posted": "2026-12-07",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
+    },
+    {
+      "title": "Account Development Representative",
+      "company": "MongoDB",
+      "location": "Hong Kong",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
     },
     {
       "title": "Account Development Representative - Arabic Speaking",
@@ -91,16 +101,6 @@
       "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462952"
-    },
-    {
-      "title": "Renewals Specialist",
-      "company": "MongoDB",
-      "location": "Mexico City",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
     }
   ]
 }
