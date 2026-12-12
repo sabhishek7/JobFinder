@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:30:16.754146+00:00",
+  "generated_at": "2026-12-12T17:08:25.295418+00:00",
   "count": 10,
   "jobs": [
     {
@@ -11,16 +11,6 @@
       "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
-    },
-    {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-11",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288466"
     },
     {
       "title": "Enterprise Account Executive, Bengaluru",
@@ -63,16 +53,6 @@
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
     },
     {
-      "title": "Account Development Representative",
-      "company": "MongoDB",
-      "location": "Hong Kong",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8433369"
-    },
-    {
       "title": "Account Development Representative - Arabic Speaking",
       "company": "MongoDB",
       "location": "Dublin",
@@ -101,6 +81,26 @@
       "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462952"
+    },
+    {
+      "title": "Renewals Specialist",
+      "company": "MongoDB",
+      "location": "Mexico City",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
+    },
+    {
+      "title": "Technical Recruiter, Contract",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland; Ireland",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-08",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8398670"
     }
   ]
 }
