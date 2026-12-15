@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:49:28.826927+00:00",
+  "generated_at": "2026-12-15T21:57:51.734322+00:00",
   "count": 10,
   "jobs": [
     {
@@ -33,24 +33,14 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
     },
     {
-      "title": "Customer Support Engineer",
-      "company": "Vercel",
-      "location": "Remote - Australia",
+      "title": "Account Development Representative",
+      "company": "MongoDB",
+      "location": "Sydney",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-07",
+      "posted": "2026-12-08",
       "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6230763004"
-    },
-    {
-      "title": "Developer Experiences Manager",
-      "company": "Vercel",
-      "location": "Hybrid - London",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-07",
-      "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896"
     },
     {
       "title": "Account Development Representative - Arabic Speaking",
@@ -101,6 +91,16 @@
       "posted": "2026-12-08",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8398670"
+    },
+    {
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "company": "ElevenLabs",
+      "location": "UK Only",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-14",
+      "source": "RemoteOK",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958"
     }
   ]
 }
