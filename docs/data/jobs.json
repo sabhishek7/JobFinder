@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-15T21:57:51.734322+00:00",
+  "generated_at": "2026-12-16T13:38:49.852796+00:00",
   "count": 10,
   "jobs": [
-    {
-      "title": "Consulting Architect - Platform",
-      "company": "Elastic",
-      "location": "India",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://jobs.elastic.co/jobs?gh_jid=7447426&gh_jid=7447426"
-    },
     {
       "title": "Enterprise Account Executive, Delhi",
       "company": "Okta",
@@ -33,64 +23,74 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
     },
     {
-      "title": "Account Development Representative",
+      "title": "Senior Software Engineer",
       "company": "MongoDB",
-      "location": "Sydney",
+      "location": "Ireland",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-09",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8438101"
     },
     {
-      "title": "Account Development Representative - Arabic Speaking",
-      "company": "MongoDB",
-      "location": "Dublin",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-08",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8273899"
-    },
-    {
-      "title": "Enterprise Business Development Representative",
+      "title": "Mid-Market Account Executive",
       "company": "MongoDB",
       "location": "Boston",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-10",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7310552"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8400504"
     },
     {
-      "title": "Financial Analyst, P&T",
-      "company": "MongoDB",
-      "location": "New York City",
+      "title": "AE, Okta & Auth0",
+      "company": "Okta",
+      "location": "Tokyo, Japan",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462952"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071"
     },
     {
-      "title": "Renewals Specialist",
+      "title": "Renewals Specialist (Italian Speaker)",
       "company": "MongoDB",
-      "location": "Mexico City",
+      "location": "Dublin, Ireland",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-15",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8487283"
     },
     {
-      "title": "Technical Recruiter, Contract",
-      "company": "MongoDB",
-      "location": "Dublin, Ireland; Ireland",
+      "title": "Solutions Architect Lead, Japan",
+      "company": "Vercel",
+      "location": "Remote - Japan",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-08",
+      "posted": "2026-12-15",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8398670"
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6293501004"
+    },
+    {
+      "title": "Strategic Account Executive",
+      "company": "Okta",
+      "location": "Massachusetts Remote",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-16",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
+    },
+    {
+      "title": "Technical Account Manager 2 - Dublin/London",
+      "company": "Datadog",
+      "location": "Dublin, Ireland; London, United Kingdom",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-12-11",
+      "source": "Greenhouse",
+      "apply_url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
     },
     {
       "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
