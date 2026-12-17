@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:38:49.852796+00:00",
+  "generated_at": "2026-12-17T08:42:12.023593+00:00",
   "count": 10,
   "jobs": [
     {
@@ -21,16 +21,6 @@
       "posted": "2026-12-11",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
-    },
-    {
-      "title": "Senior Software Engineer",
-      "company": "MongoDB",
-      "location": "Ireland",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-09",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8438101"
     },
     {
       "title": "Mid-Market Account Executive",
@@ -83,24 +73,34 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
     },
     {
-      "title": "Technical Account Manager 2 - Dublin/London",
-      "company": "Datadog",
-      "location": "Dublin, Ireland; London, United Kingdom",
+      "title": "Forward Deployed Engineer",
+      "company": "Twilio",
+      "location": "Remote - Japan; Remote - Singapore",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-16",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+    },
+    {
+      "title": "Corporate Account Executive, Okta",
+      "company": "Okta",
+      "location": "Tokyo",
       "work_mode": "Hybrid",
       "salary": "Not disclosed",
       "posted": "2026-12-11",
       "source": "Greenhouse",
-      "apply_url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420186"
     },
     {
-      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-      "company": "ElevenLabs",
-      "location": "UK Only",
-      "work_mode": "Remote",
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Sydney, New South Wales, Australia",
+      "work_mode": "Hybrid",
       "salary": "Not disclosed",
       "posted": "2026-12-14",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958"
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809"
     }
   ]
 }
