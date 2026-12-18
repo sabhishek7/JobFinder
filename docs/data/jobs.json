@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:42:12.023593+00:00",
+  "generated_at": "2026-12-18T08:36:17.978660+00:00",
   "count": 10,
   "jobs": [
     {
@@ -21,16 +21,6 @@
       "posted": "2026-12-11",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
-    },
-    {
-      "title": "Mid-Market Account Executive",
-      "company": "MongoDB",
-      "location": "Boston",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-10",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8400504"
     },
     {
       "title": "AE, Okta & Auth0",
@@ -73,34 +63,44 @@
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
     },
     {
-      "title": "Forward Deployed Engineer",
-      "company": "Twilio",
-      "location": "Remote - Japan; Remote - Singapore",
+      "title": "2027 - Legal Intern, Dublin",
+      "company": "MongoDB",
+      "location": "Dublin",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-16",
+      "posted": "2026-12-17",
       "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
     },
     {
-      "title": "Corporate Account Executive, Okta",
-      "company": "Okta",
-      "location": "Tokyo",
-      "work_mode": "Hybrid",
+      "title": "Account Development Representative - English Speaking (SDR/BDR)",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland",
+      "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-11",
+      "posted": "2026-12-17",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420186"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
     },
     {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Sydney, New South Wales, Australia",
-      "work_mode": "Hybrid",
+      "title": "Business Operations Analyst",
+      "company": "MongoDB",
+      "location": "New York City",
+      "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-14",
+      "posted": "2026-12-17",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
+    },
+    {
+      "title": "Developer Experiences Manager",
+      "company": "Vercel",
+      "location": "Hybrid - London",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-17",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
     }
   ]
 }
