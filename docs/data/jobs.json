@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-18T08:36:17.978660+00:00",
+  "generated_at": "2026-12-19T08:17:59.713207+00:00",
   "count": 10,
   "jobs": [
-    {
-      "title": "Enterprise Account Executive, Delhi",
-      "company": "Okta",
-      "location": "New Delhi, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-11",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248830"
-    },
-    {
-      "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "work_mode": "On-site",
-      "salary": "Not disclosed",
-      "posted": "2026-12-11",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016"
-    },
-    {
-      "title": "AE, Okta & Auth0",
-      "company": "Okta",
-      "location": "Tokyo, Japan",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-11",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071"
-    },
     {
       "title": "Renewals Specialist (Italian Speaker)",
       "company": "MongoDB",
@@ -83,16 +53,6 @@
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
     },
     {
-      "title": "Business Operations Analyst",
-      "company": "MongoDB",
-      "location": "New York City",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-17",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
-    },
-    {
       "title": "Developer Experiences Manager",
       "company": "Vercel",
       "location": "Hybrid - London",
@@ -101,6 +61,46 @@
       "posted": "2026-12-17",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/vercel/jobs/6270483004"
+    },
+    {
+      "title": "Business Operations Analyst",
+      "company": "MongoDB",
+      "location": "New York City",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-18",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
+    },
+    {
+      "title": "Mid Market Account Executive",
+      "company": "MongoDB",
+      "location": "Toronto",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-18",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8401328"
+    },
+    {
+      "title": "Forward Deployed Engineer",
+      "company": "Twilio",
+      "location": "Remote - Japan; Remote - Singapore",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-18",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
+    },
+    {
+      "title": "Commercial Account Executive",
+      "company": "Okta",
+      "location": "Sydney, New South Wales, Australia",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-12-14",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809"
     }
   ]
 }
