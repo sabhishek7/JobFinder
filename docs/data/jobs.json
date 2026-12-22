@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:22:55.034524+00:00",
+  "generated_at": "2026-12-22T09:20:18.952635+00:00",
   "count": 10,
   "jobs": [
     {
@@ -31,16 +31,6 @@
       "posted": "2026-12-16",
       "source": "Greenhouse",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
-    },
-    {
-      "title": "2027 - Legal Intern, Dublin",
-      "company": "MongoDB",
-      "location": "Dublin",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-17",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
     },
     {
       "title": "Account Development Representative - English Speaking (SDR/BDR)",
@@ -83,24 +73,34 @@
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8401328"
     },
     {
+      "title": "2027 - Legal Intern, Dublin",
+      "company": "MongoDB",
+      "location": "Dublin",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-21",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
+    },
+    {
       "title": "Forward Deployed Engineer",
       "company": "Twilio",
       "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-18",
+      "posted": "2026-12-21",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
     },
     {
-      "title": "Commercial Account Executive",
-      "company": "Okta",
-      "location": "Sydney, New South Wales, Australia",
+      "title": "Technical Account Manager 2 - Dublin/London",
+      "company": "Datadog",
+      "location": "Dublin, Ireland; London, United Kingdom",
       "work_mode": "Hybrid",
       "salary": "Not disclosed",
-      "posted": "2026-12-14",
+      "posted": "2026-12-17",
       "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809"
+      "apply_url": "https://careers.datadoghq.com/detail/8352757/?gh_jid=8352757"
     }
   ]
 }
