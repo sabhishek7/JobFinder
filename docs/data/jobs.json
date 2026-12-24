@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-23T08:58:09.763383+00:00",
+  "generated_at": "2026-12-24T09:07:14.298459+00:00",
   "count": 10,
   "jobs": [
-    {
-      "title": "Account Development Representative",
-      "company": "MongoDB",
-      "location": "Bengaluru",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7318466"
-    },
     {
       "title": "Developer Experiences Manager",
       "company": "Vercel",
@@ -91,6 +81,16 @@
       "posted": "2026-12-22",
       "source": "Greenhouse",
       "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
+    },
+    {
+      "title": "Renewals Specialist (Italian Speaker)",
+      "company": "MongoDB",
+      "location": "Dublin, Ireland",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-22",
+      "source": "Greenhouse",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8487283"
     },
     {
       "title": "Business Finance Manager",
