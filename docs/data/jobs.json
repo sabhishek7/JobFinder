@@ -1,96 +1,56 @@
 {
-  "generated_at": "2026-12-29T09:51:11.170775+00:00",
-  "count": 10,
+  "generated_at": "2026-12-30T09:41:17.725374+00:00",
+  "count": 6,
   "jobs": [
     {
-      "title": "2027 - Legal Intern, Dublin",
-      "company": "MongoDB",
-      "location": "Dublin",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416"
-    },
-    {
-      "title": "Account Development Representative",
-      "company": "MongoDB",
-      "location": "Sydney",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8187896"
-    },
-    {
-      "title": "Account Development Representative - English Speaking (SDR/BDR)",
-      "company": "MongoDB",
-      "location": "Dublin, Ireland",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8305915"
-    },
-    {
-      "title": "Account Development Representative, German Speaking",
-      "company": "MongoDB",
-      "location": "Dublin",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7337287"
-    },
-    {
-      "title": "Business Operations Analyst",
-      "company": "MongoDB",
-      "location": "New York City",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
-    },
-    {
-      "title": "Enterprise Business Development Representative",
-      "company": "MongoDB",
-      "location": "Boston",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7310552"
-    },
-    {
-      "title": "Mid Market Account Executive",
+      "title": "2027 - Sales Intern, Toronto",
       "company": "MongoDB",
       "location": "Toronto",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-22",
+      "posted": "2026-12-23",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8401328"
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
     },
     {
-      "title": "Renewals Specialist",
-      "company": "MongoDB",
-      "location": "Mexico City",
+      "title": "Forward Deployed Engineer",
+      "company": "Twilio",
+      "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-22",
+      "posted": "2026-12-29",
       "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8318375"
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
     },
     {
-      "title": "Business Finance Manager",
-      "company": "Lyzr Inc.",
-      "location": "Bengaluru",
+      "title": "Regional Alliances Manager - Asia",
+      "company": "Okta",
+      "location": "Singapore",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-12-23",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8050396"
+    },
+    {
+      "title": "Senior SMB Customer Account Executive (East)",
+      "company": "Okta",
+      "location": "Chicago, Illinois, United States; Washington D.C.",
+      "work_mode": "Hybrid",
+      "salary": "Not disclosed",
+      "posted": "2026-12-23",
+      "source": "Greenhouse",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385863"
+    },
+    {
+      "title": "Intermediate Backend Engineer",
+      "company": "GitLab",
+      "location": "Remote, Poland",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-22",
-      "source": "RemoteOK",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406"
+      "posted": "2026-12-23",
+      "source": "Greenhouse",
+      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002"
     },
     {
       "title": "Full Stack Software Engineer",
