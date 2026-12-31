@@ -1,56 +1,36 @@
 {
-  "generated_at": "2026-12-30T09:41:17.725374+00:00",
-  "count": 6,
+  "generated_at": "2026-12-31T09:42:45.525976+00:00",
+  "count": 4,
   "jobs": [
-    {
-      "title": "2027 - Sales Intern, Toronto",
-      "company": "MongoDB",
-      "location": "Toronto",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-23",
-      "source": "Greenhouse",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8446170"
-    },
     {
       "title": "Forward Deployed Engineer",
       "company": "Twilio",
       "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-29",
+      "posted": "2026-12-30",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
     },
     {
-      "title": "Regional Alliances Manager - Asia",
-      "company": "Okta",
-      "location": "Singapore",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-12-23",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8050396"
-    },
-    {
-      "title": "Senior SMB Customer Account Executive (East)",
-      "company": "Okta",
-      "location": "Chicago, Illinois, United States; Washington D.C.",
-      "work_mode": "Hybrid",
-      "salary": "Not disclosed",
-      "posted": "2026-12-23",
-      "source": "Greenhouse",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385863"
-    },
-    {
-      "title": "Intermediate Backend Engineer",
-      "company": "GitLab",
-      "location": "Remote, Poland",
+      "title": "Content Marketer (AEO & SEO)",
+      "company": "PostHog",
+      "location": "Remote",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-23",
+      "posted": "2026-12-30",
+      "source": "Ashby",
+      "apply_url": "https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd"
+    },
+    {
+      "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
+      "company": "Mozilla",
+      "location": "Remote Canada",
+      "work_mode": "Remote",
+      "salary": "Not disclosed",
+      "posted": "2026-12-31",
       "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8955478002"
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874"
     },
     {
       "title": "Full Stack Software Engineer",
