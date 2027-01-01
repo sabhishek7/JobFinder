@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T09:42:45.525976+00:00",
-  "count": 4,
+  "generated_at": "2027-01-01T09:59:56.428985+00:00",
+  "count": 3,
   "jobs": [
     {
       "title": "Forward Deployed Engineer",
@@ -8,29 +8,19 @@
       "location": "Remote - Japan; Remote - Singapore",
       "work_mode": "Remote",
       "salary": "Not disclosed",
-      "posted": "2026-12-30",
+      "posted": "2026-12-31",
       "source": "Greenhouse",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8494645"
     },
     {
-      "title": "Content Marketer (AEO & SEO)",
-      "company": "PostHog",
-      "location": "Remote",
-      "work_mode": "Remote",
-      "salary": "Not disclosed",
-      "posted": "2026-12-30",
-      "source": "Ashby",
-      "apply_url": "https://jobs.ashbyhq.com/PostHog/c4103ffb-e322-469a-9672-bb4587474bfd"
-    },
-    {
       "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
       "company": "Mozilla",
-      "location": "Remote Canada",
+      "location": "Remote Netherlands",
       "work_mode": "Remote",
       "salary": "Not disclosed",
       "posted": "2026-12-31",
       "source": "Greenhouse",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874"
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396608"
     },
     {
       "title": "Full Stack Software Engineer",
